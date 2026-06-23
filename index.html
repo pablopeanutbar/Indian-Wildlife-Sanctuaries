@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indian Wildlife Heritage & Conservation</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fa-solid fa-leaf"></i>
+            <span>Wildlife India Dept.</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#sanctuaries">Sanctuaries</a></li>
+            <li><a href="#statistics">Tourism Stats</a></li>
+        </ul>
+    </nav>
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1>Preserving India's Natural Heritage</h1>
+            <p>Explore the vast network of Wildlife Sanctuaries, National Parks, and Bird Sanctuaries across the diverse landscapes of India.</p>
+            <a href="#statistics" class="cta-button">Book a visit</a>
+        </div>
+        <div class="hero-overlay"></div>
+    </header>
+    <section id="statistics" class="overview-stats">
+        <div class="stat-card">
+            <div class="stat-icon"><i class="fa-solid fa-hippo"></i></div>
+            <div class="stat-info">
+                <h3>567+</h3>
+                <p>Total Wildlife Sanctuaries</p>
+            </div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-icon"><i class="fa-solid fa-dove"></i></div>
+            <div class="stat-info">
+                <h3>72+</h3>
+                <p>Total Bird Sanctuaries</p>
+            </div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-icon"><i class="fa-solid fa-users"></i></div>
+            <div class="stat-info">
+                <h3>4.2M+</h3>
+                <p>Annual Visitors</p>
+            </div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-icon"><i class="fa-solid fa-indian-rupee-sign"></i></div>
+            <div class="stat-info">
+                <h3>₹3.5B+</h3>
+                <p>Estimated Annual Revenue</p>
+            </div>
+        </div>
+    </section>
+    
+    <section id="sanctuaries" class="details-section">
+        <div class="section-header">
+            <h2>Sanctuary Directory</h2>
+            <p>Explore our beautiful sanctuaries</p>
+        </div>
+        
+
+
+        <div class="grid-container" id="sanctuaryGrid">
+            <!-- 1. Jim Corbett -->
+            <div class="detail-card sanctuary-card" data-name="Jim Corbett National Park">
+                <div class="card-image" style="background-image: url('images/pexels-dropshado-8056381.jpg');"></div>
+                <div class="card-content">
+                    <span class="badge">Wildlife Sanctuary</span>
+                    <h3>Jim Corbett National Park</h3>
+                    <button class="book-btn cta-button" style="margin-top: 15px; padding: 0.8rem 1.5rem; width: 100%; border: none; font-size: 1rem; cursor: pointer;" data-destination="jim-corbett">Book Visit</button>
+                </div>
+            </div>
+            
+            <!-- 2. Kaziranga -->
+            <div class="detail-card sanctuary-card" data-name="Kaziranga National Park">
+                <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1549366021-9f761d450615?q=80&w=2028&auto=format&fit=crop');"></div>
+                <div class="card-content">
+                    <span class="badge">Wildlife Sanctuary</span>
+                    <h3>Kaziranga National Park</h3>
+                    <button class="book-btn cta-button" style="margin-top: 15px; padding: 0.8rem 1.5rem; width: 100%; border: none; font-size: 1rem; cursor: pointer;" data-destination="kaziranga">Book Visit</button>
+                </div>
+            </div>
+            
+            <!-- 3. Bharatpur -->
+            <div class="detail-card sanctuary-card" data-name="Bharatpur Bird Sanctuary">
+                <div class="card-image" style="background-image: url('images/pexels-cgmax7-35990305.jpg');"></div>
+                <div class="card-content">
+                    <span class="badge">Bird Sanctuary</span>
+                    <h3>Bharatpur Bird Sanctuary</h3>
+                    <button class="book-btn cta-button" style="margin-top: 15px; padding: 0.8rem 1.5rem; width: 100%; border: none; font-size: 1rem; cursor: pointer;" data-destination="bharatpur">Book Visit</button>
+                </div>
+            </div>
+
+            <!-- 4. Bhagwan Mahavir -->
+            <div class="detail-card sanctuary-card" data-name="Bhagwan Mahavir Wildlife Sanctuary">
+                <div class="card-image" style="background-image: url('images/pexels-regan-dsouza-1315522347-31114607.jpg');"></div>
+                <div class="card-content">
+                    <span class="badge">Wildlife Sanctuary</span>
+                    <h3>Bhagwan Mahavir Wildlife Sanctuary</h3>
+                    <button class="book-btn cta-button" style="margin-top: 15px; padding: 0.8rem 1.5rem; width: 100%; border: none; font-size: 1rem; cursor: pointer;" data-destination="bhagwan-mahavir">Book Visit</button>
+                </div>
+            </div>
+
+            <!-- 5. Bhadra -->
+            <div class="detail-card sanctuary-card" data-name="Bhadra Wildlife Sanctuary">
+                <div class="card-image" style="background-image: url('images/pexels-raseemphotography-20620376.jpg');"></div>
+                <div class="card-content">
+                    <span class="badge">Wildlife Sanctuary</span>
+                    <h3>Bhadra Wildlife Sanctuary</h3>
+                    <button class="book-btn cta-button" style="margin-top: 15px; padding: 0.8rem 1.5rem; width: 100%; border: none; font-size: 1rem; cursor: pointer;" data-destination="bhadra">Book Visit</button>
+                </div>
+            </div>
+
+            <!-- 6. Changtang Cold Desert -->
+            <div class="detail-card sanctuary-card" data-name="Changtang Cold Desert Wildlife Sanctuary">
+                <div class="card-image" style="background-image: url('images/pexels-jayesh-krishna-althi-115346547-36959175.jpg');"></div>
+                <div class="card-content">
+                    <span class="badge">Wildlife Sanctuary</span>
+                    <h3>Changtang Cold Desert</h3>
+                    <button class="book-btn cta-button" style="margin-top: 15px; padding: 0.8rem 1.5rem; width: 100%; border: none; font-size: 1rem; cursor: pointer;" data-destination="changtang">Book Visit</button>
+                </div>
+            </div>
+
+            <!-- 7. Chilika Lake -->
+            <div class="detail-card sanctuary-card" data-name="Chilika Lake Bird Sanctuary (Nalabana)">
+                <div class="card-image" style="background-image: url('images/pexels-thomas-parker-1272388137-31402187.jpg');"></div>
+                <div class="card-content">
+                    <span class="badge">Bird Sanctuary</span>
+                    <h3>Chilika Lake Bird Sanctuary</h3>
+                    <button class="book-btn cta-button" style="margin-top: 15px; padding: 0.8rem 1.5rem; width: 100%; border: none; font-size: 1rem; cursor: pointer;" data-destination="chilika">Book Visit</button>
+                </div>
+            </div>
+
+            <!-- 8. Dachigam -->
+            <div class="detail-card sanctuary-card" data-name="Dachigam Wildlife Sanctuary">
+                <div class="card-image" style="background-image: url('images/pexels-navlakha-37351790.jpg');"></div>
+                <div class="card-content">
+                    <span class="badge">Wildlife Sanctuary</span>
+                    <h3>Dachigam Wildlife Sanctuary</h3>
+                    <button class="book-btn cta-button" style="margin-top: 15px; padding: 0.8rem 1.5rem; width: 100%; border: none; font-size: 1rem; cursor: pointer;" data-destination="dachigam">Book Visit</button>
+                </div>
+            </div>
+
+            <!-- 9. Dandeli -->
+            <div class="detail-card sanctuary-card" data-name="Dandeli Wildlife Sanctuary">
+                <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1456926631375-92c8ce872def?q=80&w=2000&auto=format&fit=crop');"></div>
+                <div class="card-content">
+                    <span class="badge">Wildlife Sanctuary</span>
+                    <h3>Dandeli Wildlife Sanctuary</h3>
+                    <button class="book-btn cta-button" style="margin-top: 15px; padding: 0.8rem 1.5rem; width: 100%; border: none; font-size: 1rem; cursor: pointer;" data-destination="dandeli">Book Visit</button>
+                </div>
+            </div>
+
+            <!-- 10. Desert National Park -->
+            <div class="detail-card sanctuary-card" data-name="Desert National Park & Sanctuary">
+                <div class="card-image" style="background-image: url('images/pexels-the-shotify-599949756-17828009.jpg');"></div>
+                <div class="card-content">
+                    <span class="badge">Wildlife Sanctuary</span>
+                    <h3>Desert National Park</h3>
+                    <button class="book-btn cta-button" style="margin-top: 15px; padding: 0.8rem 1.5rem; width: 100%; border: none; font-size: 1rem; cursor: pointer;" data-destination="desert-park">Book Visit</button>
+                </div>
+            </div>
+
+            <!-- 11. Gahirmatha -->
+            <div class="detail-card sanctuary-card" data-name="Gahirmatha Marine Sanctuary">
+                <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1559494007-9f5847c49d94?q=80&w=2000&auto=format&fit=crop');"></div>
+                <div class="card-content">
+                    <span class="badge">Marine Sanctuary</span>
+                    <h3>Gahirmatha Marine Sanctuary</h3>
+                    <button class="book-btn cta-button" style="margin-top: 15px; padding: 0.8rem 1.5rem; width: 100%; border: none; font-size: 1rem; cursor: pointer;" data-destination="gahirmatha">Book Visit</button>
+                </div>
+            </div>
+
+            <!-- 12. Gir -->
+            <div class="detail-card sanctuary-card" data-name="Gir Wildlife Sanctuary">
+                <div class="card-image" style="background-image: url('images/pexels-ajay-kumar-602391836-18876804.jpg');"></div>
+                <div class="card-content">
+                    <span class="badge">Wildlife Sanctuary</span>
+                    <h3>Gir Wildlife Sanctuary</h3>
+                    <button class="book-btn cta-button" style="margin-top: 15px; padding: 0.8rem 1.5rem; width: 100%; border: none; font-size: 1rem; cursor: pointer;" data-destination="gir">Book Visit</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3><i class="fa-solid fa-leaf"></i> Indian Wildlife Dept.</h3>
+                <p>Committed to the preservation and sustainable management of India's natural ecosystems.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="#">Guidelines for Tourists</a>
+                <a href="#">Conservation Projects</a>
+                <a href="#">Research & Data</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy;Government of India.</p>
+        </div>
+    </footer>
+<!-- Registration Modal Overlay -->
+<div id="registrationModal" class="modal-overlay">
+    <div class="modal-content">
+        <span class="close-btn" id="closeModal">&times;</span>
+        <h2>Register for a Visit</h2>
+        <p>Book your pass to explore India's wildlife.</p>
+        
+        <form id="registrationForm" novalidate>
+            <div class="form-group">
+                <label for="fullName">Full Name</label>
+                <input type="text" id="fullName" placeholder="Enter your full name">
+                <div class="error-msg" id="nameError"></div>
+            </div>
+            
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="Enter your email">
+                <div class="error-msg" id="emailError"></div>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" placeholder="Enter 10-digit phone number">
+                <div class="error-msg" id="phoneError"></div>
+            </div>
+
+            <div class="form-group">
+                <label for="destination">Select Destination</label>
+                <select id="destination">
+                    <option value="" disabled selected>Select a Sanctuary</option>
+                    <option value="jim-corbett">Jim Corbett National Park</option>
+                    <option value="kaziranga">Kaziranga National Park</option>
+                    <option value="bharatpur">Bharatpur Bird Sanctuary</option>
+                    <option value="bhagwan-mahavir">Bhagwan Mahavir Wildlife Sanctuary</option>
+                    <option value="bhadra">Bhadra Wildlife Sanctuary</option>
+                    <option value="changtang">Changtang Cold Desert</option>
+                    <option value="chilika">Chilika Lake Bird Sanctuary</option>
+                    <option value="dachigam">Dachigam Wildlife Sanctuary</option>
+                    <option value="dandeli">Dandeli Wildlife Sanctuary</option>
+                    <option value="desert-park">Desert National Park</option>
+                    <option value="gahirmatha">Gahirmatha Marine Sanctuary</option>
+                    <option value="gir">Gir Wildlife Sanctuary</option>
+                </select>
+                <div class="error-msg" id="destinationError"></div>
+            </div>
+
+            <div class="form-group">
+                <label for="visitDate">Visit Date</label>
+                <input type="date" id="visitDate">
+                <div class="error-msg" id="dateError"></div>
+            </div>
+
+            <div class="form-group">
+                <label for="visitors">Number of Visitors</label>
+                <input type="number" id="visitors" min="1" placeholder="Enter number of visitors">
+                <div class="error-msg" id="visitorsError"></div>
+            </div>
+
+            <button type="submit" class="submit-btn">Submit Booking Request</button>
+        </form>
+
+        <!-- Success Message (Hidden by default) -->
+        <div id="successMessage" class="success-message" style="display: none;">
+            <i class="fa-solid fa-circle-check"></i>
+            <h3>Registration Successful!</h3>
+            <p>Your booking details have been sent to your email.</p>
+        </div>
+    </div>
+</div>
+    <script src="app.js"></script>
+</body>
+</html>
